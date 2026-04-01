@@ -47,7 +47,7 @@ python train.py
 
 ### Tahmin
 ```bash
-python predict.py
+python grslcikti.py
 ```
 
 ### Augmentation
@@ -60,7 +60,7 @@ python augment.py
 ```
 wood-detection/
 ├── train.py          # Model eğitim scripti
-├── predict.py        # Tahmin scripti
+├── grslcikti.py        # Tahmin scripti
 ├── augment.py        # Veri artırma scripti
 └── README.md
 ```
@@ -76,4 +76,4 @@ wood-detection/
 
 ## Lisans
 
-Bu proje Tokat Gaziosmanpaşa Üniversitesi Pazar MYO Bilgisayar Programcılığı Programı BP-208 dersi ödevi kapsamında hazırlanmıştır.
+Bu proje Tokat Gaziosmanpaşa Üniversitesi Pazar MYO Bilgisayar Programcılığı Programı BP-208 dersi ödevi kapsamında Atakaan TURAN tarafından hazırlanmıştır.
